@@ -7,3 +7,5 @@
 Курс 1, группа 1, подгруппа 2
 
 NEW INFORMATION
+
+EVEN MORE INFORMATION added on web
